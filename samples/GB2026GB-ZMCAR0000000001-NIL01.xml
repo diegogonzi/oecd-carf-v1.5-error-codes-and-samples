@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CARF_OECD xmlns="urn:oecd:ties:carf:v1" version="1.5">
+  <MessageSpec>
+    <SendingEntityIN>ZMCAR0000000001</SendingEntityIN>
+    <TransmittingCountry>GB</TransmittingCountry>
+    <ReceivingCountry>GB</ReceivingCountry>
+    <MessageType>CARF</MessageType>
+    <Contact>compliance@example-rcasp.invalid</Contact>
+    <MessageRefId>GB2026GB-ZMCAR0000000001-NIL01</MessageRefId>
+    <MessageTypeIndic>CARF703</MessageTypeIndic>
+    <ReportingPeriod>2026-12-31</ReportingPeriod>
+    <Timestamp>2027-01-15T09:00:00Z</Timestamp>
+  </MessageSpec>
+</CARF_OECD>
